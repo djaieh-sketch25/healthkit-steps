@@ -1,4 +1,8 @@
 {
+  "enabledPlugins": {
+    "claude-mem@thedotmack": true,
+    "episodic-memory@superpowers-marketplace": true
+  },
   "extraKnownMarketplaces": {
     "thedotmack": {
       "source": {
@@ -12,8 +16,5 @@
         "repo": "obra/superpowers-marketplace"
       }
     }
-  },
-  "enabledPlugins": {
-    "claude-mem@thedotmack": true
   }
 }
